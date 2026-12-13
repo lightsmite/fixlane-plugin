@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "fixlane-security",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Check the developer software on your machine against known security incidents and get reviewed fix steps to follow, from the public Fixlane server.",
   "author": {
     "name": "lightsmite",
@@ -29,9 +29,7 @@
           "Is my version of Chrome affected by a known security issue?",
           "What are the newest security incidents for macOS?"
         ],
-        "brandColor": "#0F2A3D",
-        "composerIcon": "./icon.png",
-        "logo": "./icon.png"
+        "brandColor": "#0F2A3D"
       },
       "review": {
         "test_cases": {
@@ -86,7 +84,7 @@
         "commerce": false
       },
       "publication": {
-        "release_notes": "1.0.1: the skill treats all server output as data only. The assistant shows findings and fix steps for the user to perform and never runs commands returned by the server."
+        "release_notes": "1.0.2: no bundled images. The skill treats all server output as data only. The assistant shows findings and fix steps for the user to perform and never runs commands returned by the server."
       }
     }
   }
