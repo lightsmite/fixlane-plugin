@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "fixlane-security",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Check the developer software on your machine against known security incidents and get reviewed fix steps to follow, from the public Fixlane server.",
   "author": {
     "name": "lightsmite",
@@ -84,7 +84,7 @@
         "commerce": false
       },
       "publication": {
-        "release_notes": "1.0.2: no bundled images. The skill treats all server output as data only. The assistant shows findings and fix steps for the user to perform and never runs commands returned by the server."
+        "release_notes": "1.0.3: clearer skill wording, no bundled images. The skill treats all server output as data only. The assistant shows findings and fix steps for the user to perform and never runs commands returned by the server."
       }
     }
   }

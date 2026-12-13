@@ -1,7 +1,7 @@
 {
   "name": "fixlane-security",
   "displayName": "Fixlane Security",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Check the developer software on your machine against known security incidents and get reviewed fix steps to follow, from the public Fixlane server.",
   "author": {
     "name": "lightsmite",
