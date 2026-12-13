@@ -1,6 +1,6 @@
 {
   "name": "fixlane-security",
-  "description": "Fixlane: known security incidents in developer software, with reviewed fix procedures.",
+  "description": "Fixlane: known security incidents in developer software, with reviewed fix steps.",
   "owner": {
     "name": "lightsmite",
     "url": "https://github.com/lightsmite"
@@ -9,7 +9,7 @@
     {
       "name": "fixlane-security",
       "source": "./",
-      "description": "Check the developer software on your machine against known security incidents and get reviewed fix procedures.",
+      "description": "Check the developer software on your machine against known security incidents and get reviewed fix steps to follow.",
       "category": "security",
       "tags": ["security", "vulnerability", "cve", "mcp"]
     }

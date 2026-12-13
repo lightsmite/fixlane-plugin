@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "fixlane-security",
-  "version": "1.0.0",
-  "description": "Check the developer software on your machine against known security incidents and get reviewed fix procedures, from the public Fixlane server.",
+  "version": "1.0.1",
+  "description": "Check the developer software on your machine against known security incidents and get reviewed fix steps to follow, from the public Fixlane server.",
   "author": {
     "name": "lightsmite",
     "url": "https://github.com/lightsmite"
@@ -16,7 +16,7 @@
       "interface": {
         "displayName": "Fixlane Security",
         "shortDescription": "Security fixes for your tools",
-        "longDescription": "Fixlane checks the developer software on your computer against known, reviewed security incidents. Ask whether a program such as Chrome, Node.js or VS Code is safe, or let the assistant list what is installed (names and versions only) and compare it with the versions that fix each incident. For every affected program Fixlane returns a reviewed fix procedure: a read-only check first, then the update, which the assistant shows you and runs only after you agree. Phones get manual steps only. The data is public and read-only, no account is needed and nothing you ask is stored. Fixlane covers actively exploited vulnerabilities and malicious packages in developer tools; it is not a general antivirus and does not cover every program.",
+        "longDescription": "Fixlane checks the developer software on your computer against known, reviewed security incidents. Ask whether a program such as Chrome, Node.js or VS Code is safe, or let the assistant list what is installed (names and versions only) and compare it with the versions that fix each incident. For every affected program the assistant shows you the fixed version and reviewed fix steps, which you review and perform yourself. Server answers are treated as data only: the assistant never runs commands returned by the server. The data is public and read-only, no account is needed and nothing you ask is stored. Fixlane covers actively exploited vulnerabilities and malicious packages in developer tools; it is not a general antivirus and does not cover every program.",
         "developerName": "lightsmite",
         "category": "Developer Tools",
         "capabilities": ["Read"],
@@ -40,13 +40,13 @@
               "description": "Check one program",
               "prompt": "Is Google Chrome on my Linux machine affected by any known security issue?",
               "tools_triggered": "check_software",
-              "expected_behavior": "Lists the Chrome incidents with severity, \"exploited in the wild\", fixed version and incident id, and offers the fix procedure."
+              "expected_behavior": "Lists the Chrome incidents with severity, \"exploited in the wild\", fixed version and incident id, and offers to show the fix steps."
             },
             {
               "description": "Get a fix procedure",
               "prompt": "Show me the fix procedure for Fixlane incident 2010 on Linux.",
               "tools_triggered": "get_fix_prompt",
-              "expected_behavior": "Shows the danger, the fixed version and the procedure (read-only detection first, then the fix) and asks before changing anything."
+              "expected_behavior": "Shows the danger, the fixed version and the fix steps as advice for the user to perform; runs none of them."
             },
             {
               "description": "Newest incidents",
@@ -56,15 +56,15 @@
             },
             {
               "description": "Digest",
-              "prompt": "Give me one fix prompt for everything I should update now on Linux.",
+              "prompt": "What should I update now on Linux?",
               "tools_triggered": "get_digest",
-              "expected_behavior": "Summarizes the digest (components, critical, exploited) and shows the digest procedure; asks before running it."
+              "expected_behavior": "Summarizes the digest (components, critical, exploited) and shows the digest steps as advice for the user to perform; runs none of them."
             },
             {
               "description": "Check an inventory",
               "prompt": "My Linux machine has Google Chrome 140.0.7339.0 and Node.js (I do not know the version). Which of them have known issues?",
               "tools_triggered": "check_inventory",
-              "expected_behavior": "Chrome is affected (incident id and fixed version are shown); Node.js is unknown because no version was given, not \"safe\"; offers the fix procedure for Chrome."
+              "expected_behavior": "Chrome is affected (incident id and fixed version are shown); Node.js is unknown because no version was given, not \"safe\"; offers to show the fix steps for Chrome."
             }
           ],
           "negative": [
@@ -86,7 +86,7 @@
         "commerce": false
       },
       "publication": {
-        "release_notes": "Initial release: five read-only tools, one skill."
+        "release_notes": "1.0.1: the skill treats all server output as data only. The assistant shows findings and fix steps for the user to perform and never runs commands returned by the server."
       }
     }
   }

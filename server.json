@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.lightsmite/fixlane",
   "title": "Fixlane",
-  "description": "Known security incidents in developer software, with reviewed fix procedures.",
-  "version": "1.0.0",
+  "description": "Known security incidents in developer software, with reviewed fix steps.",
+  "version": "1.0.1",
   "websiteUrl": "https://fixlane.poparecon.com/",
   "repository": {
     "url": "https://github.com/lightsmite/fixlane-plugin",
